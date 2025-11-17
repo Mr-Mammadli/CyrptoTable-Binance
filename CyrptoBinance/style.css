@@ -1,0 +1,154 @@
+:root {
+  --bg: #0b0e11;
+  --card: #181a20;
+  --muted: #a1a1a1;
+  --accent: #f0b90b;
+  --shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui;
+  background: var(--bg);
+  padding: 32px;
+  color: #eaecef;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #2b3139;
+}
+
+h1 {
+  font-size: 80px;
+  margin: 0 0 10px;
+  color: #f0b90b;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+p.lead {
+  color: #c7bde7;
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 25px;
+  padding: 25px 80px;
+}
+.textb{
+    padding-left: 20px;
+}
+
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.search {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2b3139;
+  background: #0e1116;
+  color: #eaecef;
+}
+.search input {
+  border: 0;
+  outline: 0;
+  font-size: 14px;
+  width: 100%;
+  background: transparent;
+  color: #eaecef;
+}
+
+.badge {
+  background: #2b3139;
+  color: #f0b90b;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: 1px solid #3a3f45;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #eaecef;
+}
+thead th {
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+  color: #eaecef;
+  cursor: pointer;
+  border-bottom: 1px solid #2b3139;
+}
+tbody td {
+  padding: 12px 14px;
+  border-top: 1px solid #2b3139;
+  vertical-align: middle;
+}
+
+tr:hover td {
+  background: #13161c;
+}
+
+.name-cell {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 4px;
+  display: inline-grid;
+  place-items: center;
+  font-weight: 600;
+  color: black;
+  background: #f0b90b;
+}
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.change-positive {
+  color: #0ecb81;
+  font-weight: 600;
+}
+.change-negative {
+  color: #f6465d;
+  font-weight: 600;
+}
+
+th .sort-arrow {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-left: 6px;
+}
+
+.empty {
+  padding: 36px;
+  text-align: center;
+  color: var(--muted);
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CryptoTable-Binance</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Binance_Logo.svg" alt="">
+        <span class="textb">BINANCE</span></h1>
+      <p class="lead">This platform lets users explore coins, search instantly, and open Binance trading pages directly with one click.</p>
+
+      <div class="controls">
+        <div class="search" title="searcher">
+          🔎
+          <input id="searchInput" placeholder="Search by name or ticker..." />
+        </div>
+        <div class="badge"> Total:<span id="totalCount">0</span></div>
+      </div>
+
+      <div id="tableWrap">
+        <table id="cryptoTable">
+          <thead>
+            <tr>
+              <th data-key="name">Name <span class="sort-arrow" id="nameArrow">⇅</span></th>
+              <th>Ticker</th>
+              <th>Value</th>
+              <th>Change</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+        <div id="empty" class="empty" style="display:none">NOT FOUND</div>
+      </div>
+    </div>
+  </div>
+  
+
+
+
+  <script src="./app.js"></script>
+</body>
+</html>
